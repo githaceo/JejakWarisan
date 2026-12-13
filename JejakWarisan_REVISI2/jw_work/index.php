@@ -181,7 +181,7 @@ $mapStories=array_values(array_filter(
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
@@ -194,7 +194,7 @@ $mapStories=array_values(array_filter(
 
 <a class="brand" href="?page=home">
     <img class="brand-symbol"
-         src="assets/images/lion-king-logo.png"
+         src="assets/images/lion-king-logo.webp"
          alt="Lion King JejakWarisan">
 
     <span>
@@ -686,31 +686,30 @@ $mapStories=array_values(array_filter(
 
 <?php else: ?>
 
-<section class="hero">
+<section class="hero" style="--hero-image: url('https://commons.wikimedia.org/wiki/Special:FilePath/Ulun_Danu_Bratan_Bali.jpg?width=2000')">
 
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
 
-        <p class="eyebrow">
-            ✦ THE LIVING HERITAGE OF NORTH BALI
+        <p class="eyebrow hero-kicker">
+            WARISAN HIDUP · BALI UTARA
         </p>
 
         <h1>
-            Buleleng punya<br>
-            <em>cerita untukmu.</em>
+            Menelusuri<br>
+            jejak budaya <em>Buleleng.</em>
         </h1>
 
-        <p>
-            Temukan tempat, tradisi, rasa, dan kisah
-            yang membuat Buleleng istimewa.
-            Mulai perjalananmu hanya dengan satu klik.
+        <p class="hero-description">
+            Temukan cerita, tradisi, dan kekayaan budaya
+            yang hidup di tanah Bali Utara.
         </p>
 
         <div class="hero-actions">
 
-            <a class="btn btn-gold" href="#jelajah">
-                Mulai jelajahi ↓
+            <a class="btn btn-gold" href="#kategori">
+                Jelajahi sekarang <span aria-hidden="true">↗</span>
             </a>
 
             <a class="btn btn-glass" href="?page=map">
@@ -723,11 +722,6 @@ $mapStories=array_values(array_filter(
             BALI UTARA · INDONESIA
         </div>
 
-    </div>
-
-    <div class="hero-orb">
-        JW
-        <span>HERITAGE<br>EXPERIENCE</span>
     </div>
 
 </section>
@@ -753,6 +747,50 @@ $mapStories=array_values(array_filter(
         <i>↗</i>
     </a>
 
+</section>
+
+
+<section class="category-section" id="kategori">
+    <div class="wrap">
+        <div class="category-heading">
+            <div>
+                <p class="eyebrow">JELAJAHI KATEGORI</p>
+                <h2>Kenali lebih dekat<br><em>kekayaan budaya Buleleng.</em></h2>
+            </div>
+            <p class="category-intro">Setiap tradisi menyimpan cerita. Pilih jejak yang ingin kamu kenali lebih jauh.</p>
+        </div>
+
+        <div class="category-grid">
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Balinese_Barong_Dance.jpg?width=900" alt="Pertunjukan Barong Bali" referrerpolicy="no-referrer">
+                <span class="category-icon">✺</span><span class="category-name">Cerita Rakyat</span>
+            </a>
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Upacara_Melasti_Masyarakat_Hindu_Bali.jpg?width=900" alt="Upacara Melasti di Bali" referrerpolicy="no-referrer">
+                <span class="category-icon">❋</span><span class="category-name">Tradisi &amp; Upacara</span>
+            </a>
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Melestarikan_Permainan_Tradisional.jpg?width=900" alt="Anak-anak memainkan permainan tradisional" referrerpolicy="no-referrer">
+                <span class="category-icon">◇</span><span class="category-name">Permainan Tradisional</span>
+            </a>
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pertunjukan_Tari_Tradisional_di_Bali.jpg?width=900" alt="Pertunjukan tari tradisional Bali" referrerpolicy="no-referrer">
+                <span class="category-icon">✧</span><span class="category-name">Kesenian</span>
+            </a>
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Balinese_Cuisine.jpg?width=900" alt="Hidangan kuliner khas Bali" referrerpolicy="no-referrer">
+                <span class="category-icon">❖</span><span class="category-name">Kuliner</span>
+            </a>
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Weaving_in_Bali.jpg?width=900" alt="Perajin sedang menenun kain di Bali" referrerpolicy="no-referrer">
+                <span class="category-icon">⌘</span><span class="category-name">Kerajinan</span>
+            </a>
+            <a class="category-card" href="#jelajah">
+                <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rice_Terrace_in_Bali_-_Subak_01.jpg?width=900" alt="Lanskap sawah dengan sistem Subak di Bali" referrerpolicy="no-referrer">
+                <span class="category-icon">❧</span><span class="category-name">Pengetahuan Lokal</span>
+            </a>
+        </div>
+    </div>
 </section>
 
 
@@ -848,8 +886,9 @@ $mapStories=array_values(array_filter(
     </p>
 
     <small>
-        © <?=date('Y')?> JEJAKWARISAN · LIVING HERITAGE EXPERIENCE
+        © <?=date('Y')?> JEJAKWARISAN · MERAWAT CERITA, MENJAGA WARISAN
     </small>
+    <small class="photo-credit-note">Foto kategori: Wikimedia Commons · kredit dan lisensi foto tercantum pada PHOTO-CREDITS.md</small>
 
 </footer>
 
